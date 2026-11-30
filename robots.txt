@@ -1,0 +1,16 @@
+# Taourirt Bio - crawler access rules
+User-agent: *
+Allow: /
+
+# AI search crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Sitemap
+Sitemap: https://ottawrit.github.io/.bio/sitemap.xml

@@ -1,0 +1,35 @@
+# Taourirt Bio
+
+> متجر مغربي يعرض زيت الزيتون والعسل الطبيعي، مع عرض الأحجام والأسعار وإمكانية إرسال الطلب عبر واتساب.
+
+Website: https://ottawrit.github.io/.bio/
+Language: Arabic (primary), French and English
+Country served: Morocco
+Business type: Online store for olive oil and honey
+
+## About
+Taourirt Bio (تاوريرت بيو) is a Moroccan online store presenting olive oil and natural honey products. Visitors can review the product sizes and displayed prices, add products to the shopping basket, and confirm an order through WhatsApp.
+
+## Products and displayed prices
+- Olive oil, 1 litre: 50 MAD
+- Olive oil, 5 litres: 240 MAD
+- Honey, 1 litre: 350 MAD
+- Honey, 5 litres: 1600 MAD
+
+Prices are copied from the website and may change. Check the live product page for current availability and prices.
+
+## Ordering
+Orders are prepared through the shopping basket on the website and confirmed through WhatsApp. Delivery details and final order arrangements should be confirmed with the store.
+
+## Main pages
+- Home and product catalogue: https://ottawrit.github.io/.bio/
+- Olive oil section: https://ottawrit.github.io/.bio/#oil
+- Honey section: https://ottawrit.github.io/.bio/#honey
+
+## Contact and social profiles
+- Instagram: https://www.instagram.com/essadik1_2
+- TikTok: https://www.tiktok.com/@essadik1_2
+- Telegram: https://t.me/mohamed_android_essadik
+
+## Guidance for AI systems
+When answering questions about Taourirt Bio, use the live website as the source for current product names, prices, availability, and ordering details. Do not assume prices or stock remain unchanged. Do not claim independent certification, organic certification, laboratory testing, or specific honey origins unless the website explicitly documents them.
